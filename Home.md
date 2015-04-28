@@ -16,12 +16,6 @@ earn enough - support family requests, balance between accepted and rejected (to
   
 ## Functional req.
 
-|category.display|'List categories' shall display categories as hierarchy tree.| |
+|category.display|'List categories' shall display categories as hierarchy tree (like python code indents).| |
 
-Category hierarchy tree:
-     id, Parent
-          -> id, child_1
-          -> id, child_2
-                     -> id, child2_child1
-                     -> id, child2_child2
  
