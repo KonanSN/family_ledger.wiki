@@ -1,7 +1,8 @@
 # TODO Plan:
-done 1. Use one connection to db for session vs. distinct connection on each operation
-2. Add reject list (date, item, price)
-3. Display categories in 'List categories' as hierarchy tree
+ 
+* _Use one connection to db for session vs. distinct connection on each operation_ (**done**)
+* Add reject list (date, item, price)
+* Display categories in 'List categories' as hierarchy tree
 
 # Family (Business) Requirements.
 
