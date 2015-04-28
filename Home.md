@@ -16,8 +16,6 @@ earn enough - support family requests, balance between accepted and rejected (to
   
 ## Functional req.
 
-|id|description| |
-|---+---+---|
 |category.display|'List categories' shall display categories as hierarchy tree.| |
 
 Category hierarchy tree:
