@@ -1,4 +1,4 @@
-* TODO Plan:
+* TODO:
  
 1. Add reject list (date, item, price)
 
