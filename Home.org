@@ -18,7 +18,12 @@ earn enough - support family requests, balance between accepted and rejected (to
 
 |id|description| |
 |---+---+---|
-|category.display|'List categories' shall display categories as hierarchy tree.
-                   id, Parent
-                           -> id, child
-                                     -> id, child | |
+|category.display|'List categories' shall display categories as hierarchy tree.| |
+
+Category hierarchy tree:
+     id, Parent
+          -> id, child_1
+          -> id, child_2
+                     -> id, child2_child1
+                     -> id, child2_child2
+ 
