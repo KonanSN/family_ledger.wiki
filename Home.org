@@ -1,6 +1,6 @@
 # TODO Plan:
  
-* _Use one connection to db for session vs. distinct connection on each operation_ (**done**)
+* 
 * Add reject list (date, item, price)
 
 
@@ -16,6 +16,6 @@ earn enough - support family requests, balance between accepted and rejected (to
   
 ## Functional req.
 
-|category.display|'List categories' shall display categories as hierarchy tree (like python code indents).| |
-
+|category.display|'List categories' shall display categories as hierarchy tree (like python code indents)| |
+|db.connection|Use one connection to db for session vs. distinct connection on each operation |(**done**) |
  
