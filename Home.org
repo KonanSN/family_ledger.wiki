@@ -1,6 +1,6 @@
 * TODO Plan:
  
-1 Add reject list (date, item, price)
+1. Add reject list (date, item, price)
 
 
 * Family (Business) Requirements.
